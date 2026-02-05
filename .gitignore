@@ -20,5 +20,5 @@ ENV/
 *.swp
 *.swo
 
-*.json
-*.md
+*.apifox.json
+*.apifox.md
